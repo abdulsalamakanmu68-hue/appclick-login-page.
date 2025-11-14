@@ -132,7 +132,7 @@ margin-top: 10px;
 }
 @media (max-width: 600px){
     .right-div{
-        flex-direction: column;
+        
     }
 }
 
